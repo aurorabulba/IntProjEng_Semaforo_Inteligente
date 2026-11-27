@@ -62,6 +62,3 @@ As temporizações de permanência em cada estado são controladas por funções
 Um veículo é considerado presente quando o sensor mede uma distância menor que **10 cm**.
 
 ## 5. Circuito do Semáforo Inteligente no TinkerCad
-![Circuito do semáforo inteligente no Tinkercad](<img width="1536" height="598" alt="semaforo" src="https://github.com/user-attachments/assets/18741faa-8646-4f13-b59e-aee348c7c3a9" />)
-
-[semaforo.pdf](https://github.com/user-attachments/files/35522526/semaforo.pdf)
